@@ -1,0 +1,235 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,700;1,800&family=DM+Sans:wght@400;450;500;550;600;650;700&display=swap');
+
+/* Flat colors, endpoints and highlights sampled independently from the archive and results PNGs. */
+:root {
+  color-scheme: dark;
+  --bg: #000b1a;
+  --bg-soft: #010e1d;
+  --panel: #041223;
+  --panel2: #112031;
+  --panel-hover: #082956;
+  --input: #020f1d;
+  --line: #1a2c44;
+  --line-strong: #405b78;
+  --chrome: #010e1df7;
+  --blue: #0051f0;
+  --blue-deep: #0042cf;
+  --blue-hover: #045fff;
+  --blue-edge: #0087f1;
+  --blue-button: linear-gradient(180deg, var(--blue-hover), var(--blue) 45%, var(--blue-deep));
+  /* Lighter blues keep accent text readable on dark surfaces. */
+  --blue-text: #9ab3f1;
+  --blue2: #9ab3f1;
+  --cyan: #a9fbfb;
+  --cyan-deep: #002a3a;
+  --purple: #dac4f9;
+  --violet: #9c4eef;
+  --violet-line: #6b40a3;
+  --violet-surface: #26035e;
+  --violet-wash: #9a21f620;
+  --violet-badge: linear-gradient(160deg, #9a21f6, #7d23e8 58%, #5d18aa);
+  --electric-blue: #075ff0;
+  --logo-purple: #b148fa;
+  --logo-edge: #d89bfd;
+  --brand-discord: #5865f2;
+  --brand-youtube: #ff0033;
+  --race-control-purple: #6817d0;
+  --race-control-purple-hover: #7824e1;
+  --logo-archive-silver: linear-gradient(174deg, #fff 16%, #e4e5e5 64%, #f1f4ff 90%);
+  --logo-silver: linear-gradient(174deg, #ffffff 5%, #cbd3e5 34%, #9eacc4 48%, #f1f4ff 54%, #b9c4dc 73%, #f1f4ff 98%);
+  --white: #FFFFFF;
+  --ink: var(--white);
+  --silver: #F1F4FF;
+  --muted: #b1bdd4;
+  --quiet: #9eafcd;
+  --accent-surface: #112134;
+  --accent-border: #314863;
+  --podium-gold: #fbd95b;
+  --podium-gold-shade: #c59115;
+  --podium-silver: #e4e5e5;
+  --podium-bronze: #f5d0b0;
+  --table-header: #121d23;
+  --table-row: #00070f;
+  --table-row-alt: #101a20;
+  --circuit-bed: #172B50;
+  --ambient: radial-gradient(ellipse 80% 560px at 65% 0, #0829564d, transparent 75%);
+}
+
+html { background: var(--bg); }
+body { background: var(--ambient), var(--bg); }
+::selection { background: var(--blue-deep); color: var(--white); }
+
+/* Editable road-car wordmark with its vector roofline above the lettering. */
+:is(.brand, .a2w-brand) .brand-wordmark {
+  display: inline-block;
+  position: relative;
+  isolation: isolate;
+  padding-top: .58em;
+  line-height: 1.08;
+  font-synthesis: weight style;
+  white-space: nowrap;
+}
+.a2w-brand.archive-brand { gap: .65rem; }
+.a2w-brand.archive-brand .brand-wordmark { padding-top: 0; }
+.a2w-brand.archive-brand .brand-roofline,
+.a2w-brand.archive-brand .brand-wordmark .brand-road-cars,
+.a2w-brand.archive-brand .brand-motorsport::after { display: none; }
+.brand-racing-slashes {
+  display: inline-block; flex-shrink: 0; width: .95em; height: 1.55em; transform: skewX(-31deg);
+  background: linear-gradient(90deg, var(--blue) 42%, transparent 42% 57%, var(--blue-hover) 57%);
+}
+
+:is(.brand, .a2w-brand) .brand-roofline {
+  position: absolute;
+  top: 0;
+  left: 8%;
+  width: 84%;
+  height: .64em;
+  overflow: visible;
+  fill: none;
+  stroke: var(--blue-text);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 2px #245bff52);
+  pointer-events: none;
+}
+
+:is(.brand, .a2w-brand) .brand-roofline .roof-violet { stroke: var(--violet); }
+
+:is(.brand, .a2w-brand) .brand-letters {
+  display: inline-block;
+  color: var(--white);
+  vertical-align: baseline;
+}
+
+:is(.brand, .a2w-brand) .brand-two {
+  display: inline-block;
+  font-size: 1.34em;
+  line-height: .9;
+  /* Paint the italic overhang without changing the wordmark's spacing. */
+  padding-inline-end: .15em;
+  margin-inline: .025em -.11em;
+  vertical-align: -.015em;
+  color: var(--electric-blue);
+}
+
+:is(.brand, .a2w-brand) .brand-wordmark .brand-motorsport {
+  display: block;
+  position: relative;
+  margin-top: .06em;
+  padding-bottom: .14em;
+  color: var(--white);
+  font-size: .72em;
+  font-weight: 800;
+  font-style: italic;
+  letter-spacing: .08em;
+  line-height: 1.05;
+  text-align: center;
+  text-shadow: 0 1px 1px #382045;
+}
+
+:is(.brand, .a2w-brand) .brand-motorsport::after {
+  content: '';
+  position: absolute;
+  height: 1px;
+  left: 10%;
+  right: 10%;
+  bottom: 0;
+  background: linear-gradient(90deg, transparent, var(--blue2) 32%, var(--violet) 66%, transparent);
+  box-shadow: 0 0 4px #245bff26;
+}
+
+:is(.brand, .a2w-brand) .brand-wordmark .brand-road-cars {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+  margin-top: .3em;
+  color: var(--silver);
+  font-size: .32em;
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: .4em;
+  line-height: 1.3;
+}
+
+:is(.brand, .a2w-brand) .brand-road-cars::before,
+:is(.brand, .a2w-brand) .brand-road-cars::after {
+  content: '';
+  flex: 1;
+  min-width: 1em;
+  height: .3em;
+  background: linear-gradient(90deg, #123b9c40, var(--blue) 65%, var(--cyan));
+  clip-path: polygon(7% 0, 100% 0, 93% 100%, 0 100%);
+}
+
+@supports ((background-clip: text) or (-webkit-background-clip: text)) {
+  :is(.brand, .a2w-brand) .brand-letters {
+    background: var(--logo-silver);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: .15px #f0f0ff80;
+    filter: drop-shadow(0 1px 0 #080511);
+  }
+
+  .a2w-brand.archive-brand .brand-letters { background-image: var(--logo-archive-silver); filter: none; }
+
+  :is(.brand, .a2w-brand) .brand-wordmark .brand-motorsport {
+    background: linear-gradient(180deg, #ffffff 8%, #f0f3fa 40%, #abb8cb 70%, #e1e8f1 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :is(.brand, .a2w-brand) .brand-wordmark :is(.brand-two, .brand-letters, .brand-motorsport, .brand-road-cars) {
+    background: none;
+    color: LinkText;
+    -webkit-text-fill-color: LinkText;
+    -webkit-text-stroke: 0;
+    filter: none;
+    text-shadow: none;
+  }
+  :is(.brand, .a2w-brand) .brand-motorsport::after,
+  :is(.brand, .a2w-brand) .brand-road-cars::before,
+  :is(.brand, .a2w-brand) .brand-road-cars::after { display: none; }
+  :is(.brand, .a2w-brand) .brand-roofline { stroke: LinkText; filter: none; }
+  :is(.brand, .a2w-brand) .brand-roofline .roof-violet { stroke: LinkText; }
+}
+
+.admin-login-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 38px;
+  padding: 8px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 5px;
+  background: var(--panel2);
+  color: var(--blue2);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.admin-login-link:hover {
+  border-color: var(--accent-border);
+  background: var(--panel-hover);
+  color: var(--cyan);
+}
+
+:where(a, button, input, select, textarea, summary):focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

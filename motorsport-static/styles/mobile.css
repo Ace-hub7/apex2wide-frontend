@@ -1,0 +1,10 @@
+@media(max-width:700px) {
+  .paddock {--barHeight:var(--mobileBar)}
+  .paddock .page-tabs {justify-content:flex-start}
+  .paddock header.rail nav {width:100%}
+  .feature-grid,.paddock .vote-grid {grid-template-columns:minmax(0,1fr)}
+  .page-actions {max-width:100%}
+}
+html[data-build=mobile] {max-width:430px;margin:auto;background:#0A0F2E}
+html[data-build=mobile] .feature-grid, html[data-build=mobile] .vote-grid {grid-template-columns:minmax(0,1fr)}
+html[data-build=mobile] .paddock header.rail nav {width:100%}

@@ -1,0 +1,92 @@
+.vote-page { padding-bottom: 32px; }
+.vote-hero {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 26px;
+  margin-block: 20px;
+  border: 1px solid var(--accent-border);
+  background: linear-gradient(90deg,#06172b 45%,#06172b48), url('/racing/sebring-home-820.webp') right 45% / auto 170% no-repeat #06172b;
+}
+.vote-hero svg { flex: none; color: var(--blue-text); }
+.vote-hero h1 { margin: 0; font-size: clamp(1.6rem,4vw,3rem); }
+.vote-hero h1 span { color: var(--blue-text); }
+.vote-hero p, .vote-denominator, .vote-results header > span, .vote-discord span { color: var(--muted); }
+.vote-hero p { margin: 6px 0 0; }
+.vote-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 16px; }
+.vote-right { display: grid; align-content: start; gap: 16px; min-width: 0; }
+.vote-form, .vote-deadline, .vote-results, .vote-details, .vote-discord, .vote-empty { padding: 16px; }
+.vote-panel-title, .vote-discord h2 { display: flex; align-items: center; gap: 10px; margin: 0; font-size: 1.2rem; }
+.vote-panel-title svg { flex: none; color: var(--blue-text); }
+.vote-form > .league-button { margin-top: 12px; }
+.vote-sign-in-help { margin-top: 10px; color: var(--muted); font-size: .9rem; }
+.vote-sign-in-help summary { color: var(--blue-text); cursor: pointer; padding-block: 6px; }
+.vote-sign-in-help p { margin: 8px 0 0; }
+.vote-form fieldset { display: grid; gap: 16px; padding: 0; margin: 18px 0; border: 0; min-width: 0; }
+.vote-field, .vote-field label { display: grid; gap: 6px; }
+.vote-field select, .vote-field input { width: 100%; min-width: 0; min-height: 44px; }
+.vote-current { border: 1px solid var(--accent-border); border-radius: 5px; margin-bottom: 16px; padding: 12px; }
+.vote-current h3 { margin: 0 0 8px; }
+.vote-current p { color: var(--muted); }
+.vote-current ul, .vote-ranking { list-style: none; margin: 0; padding: 0; }
+.vote-current li, .vote-results header, .vote-discord, .vote-deadline { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+.vote-current li + li { border-top: 1px solid var(--line); }
+.vote-class { display: flex; align-items: center; min-width: 0; gap: 8px; overflow-wrap: anywhere; }
+.vote-class b { flex: none; background: #075ff0; color: white; text-align: center; min-width: 30px; padding: 2px 6px; }
+.vote-submit { background: #5943d8; }
+.vote-form button:disabled { opacity: .68; cursor: default; }
+.vote-deadline time { display: block; margin-block-start: 8px; font-weight: 700; }
+.vote-countdown { text-align: center; }
+.vote-countdown > div { display: flex; gap: 12px; justify-content: center; margin-top: 4px; }
+.vote-countdown span { display: grid; font-size: .75rem; }
+.vote-countdown b { color: #ad65f5; font-size: 1.4rem; line-height: 1.15; }
+.vote-ranking li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(30px, 1.25fr) max-content; align-items: center; gap: 8px; min-height: 40px; border-top: 1px solid var(--line); }
+.vote-ranking progress { width: 100%; height: 12px; accent-color: #075ff0; }
+.vote-total { text-align: right; font-variant-numeric: tabular-nums; }
+.vote-details li + li { margin-top: 6px; }
+.vote-discord { justify-content: flex-start; margin-top: 16px; }
+.vote-discord span { margin-inline-start: auto; }
+@media (max-width: 740px) {
+  .vote-grid { grid-template-columns: minmax(0, 1fr); }
+  .vote-hero { padding: 16px; gap: 12px; }
+  .vote-hero svg { width: 28px; }
+  .vote-discord span { margin-inline-start: 0; }
+}
+.vote-poll-links { display: flex; flex-wrap: wrap; gap: 8px; margin-block: 12px; }
+.vote-poll-links a[aria-current="page"] { background: #075ff0; color: #fff; }
+.vote-page { --vote-surface: #10243c; --vote-line: #2f4762; }
+.vote-page .league-panel { background: #06172b; border-color: var(--vote-line); }
+.vote-poll-name { margin: 20px 0 8px; font-size: clamp(1.2rem, 3vw, 1.65rem); }
+.vote-form .vote-submit { background: #075ff0; border-color: #075ff0; }
+.vote-field select { background: var(--vote-surface); border: 1px solid var(--vote-line); padding: 8px; font-size: 1rem; }
+.vote-custom { display: grid; gap: 10px; padding: 12px; background: var(--vote-surface); border-radius: 5px; }
+.vote-custom p { margin: 0; color: var(--muted); font-size: .9rem; }
+.vote-current { background: var(--vote-surface); border-color: var(--vote-line); }
+.vote-current li { gap: 6px; padding-block: 4px; }
+.vote-results header { align-items: baseline; }
+.vote-denominator { margin: 8px 0 14px; font-size: .85rem; }
+.vote-ranking li { gap: 8px; padding-block: 5px; grid-template-columns: minmax(0, 1.25fr) minmax(24px, 1fr) max-content; }
+.vote-ranking progress { height: 8px; border: 0; border-radius: 5px; background: var(--vote-surface); }
+.vote-ranking progress::-webkit-progress-bar { border-radius: 5px; background: var(--vote-surface); }
+.vote-ranking progress::-webkit-progress-value { border-radius: 5px; background: #075ff0; }
+.vote-ranking progress::-moz-progress-bar { border-radius: 5px; background: #075ff0; }
+.vote-countdown b { color: var(--blue-text); }
+@media (max-width: 740px) {
+  .vote-right { display: contents; }
+  .vote-deadline { order: -1; }
+  .vote-field select { font-size: 16px; }
+}
+
+/* Match the public dashboard without changing ballot behavior. */
+.vote-site .vote-page {--vote-surface:#19243d;--vote-line:#41496f}
+.vote-site .vote-hero {border-radius:10px;background:linear-gradient(90deg,#18152e 30%,#101a3280),url('/racing/sebring-home-820.webp') right center/cover}
+.vote-site .vote-page .league-panel {background:linear-gradient(145deg,#192343,#0b1428 70%);border-color:var(--vote-line);border-radius:9px}
+.vote-site .vote-panel-title {color:#f1f4ff}
+.vote-site .vote-poll-links a[aria-current="page"],.vote-site .vote-form .vote-submit {background:#19d5e5;border-color:#19d5e5;color:#071322}
+.vote-site .vote-class b {background:#34265b;color:#fff;border-radius:4px}
+.vote-site .vote-ranking progress {accent-color:#19d5e5}
+.vote-site .vote-ranking progress::-webkit-progress-value {background:#19d5e5}
+.vote-site .vote-ranking progress::-moz-progress-bar {background:#19d5e5}
+.vote-site .vote-field :is(select,input) {color:#f1f4ff;background:#101a32;border-color:#61538b}
+.vote-site .vote-ranking li {min-height:44px}
+@media(max-width:740px){.vote-site .vote-form,.vote-site .vote-results{padding:12px}.vote-site .vote-poll-links a{flex:1 1 auto}.vote-site .vote-ranking li{grid-template-columns:minmax(0,1.5fr) minmax(24px,1fr) max-content}}

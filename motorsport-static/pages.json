@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "races",
+    "title": "Race Calendar",
+    "description": "Upcoming championship rounds and community race nights.",
+    "actions": [
+      "fun-races",
+      "results"
+    ]
+  },
+  {
+    "slug": "fun-races",
+    "title": "Fun Races",
+    "description": "Find your next community race and check its entry details.",
+    "actions": [
+      "discord",
+      "class-voting"
+    ]
+  },
+  {
+    "slug": "drivers",
+    "title": "Drivers",
+    "description": "Search the public roster by driver, team or racing number.",
+    "actions": [
+      "championship",
+      "discord"
+    ]
+  },
+  {
+    "slug": "media",
+    "title": "Media Hub",
+    "description": "Race coverage, hotlaps and news from iRacing.",
+    "actions": [
+      "youtube",
+      "iracing"
+    ]
+  },
+  {
+    "slug": "championship",
+    "title": "Championship",
+    "description": "Season standings from published championship rounds.",
+    "actions": [
+      "results",
+      "drivers"
+    ]
+  },
+  {
+    "slug": "results",
+    "title": "Race Results",
+    "description": "Find a completed race and open its classification.",
+    "actions": [
+      "championship",
+      "races"
+    ]
+  },
+  {
+    "slug": "class-voting",
+    "title": "Class Voting",
+    "description": "Choose the cars and tracks for the next community race.",
+    "actions": [
+      "fun-races",
+      "cars"
+    ]
+  },
+  {
+    "slug": "cars",
+    "title": "Car Classes",
+    "description": "Explore the cars in each class and find their scheduled events.",
+    "actions": [
+      "class-voting",
+      "races"
+    ]
+  }
+]
